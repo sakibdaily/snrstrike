@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SNR STRIKE ⚡ — Global Trading Community</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;600;700;900&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+
+
+
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur-o"></div>
+<canvas id="c"></canvas>
+
+<!-- ══ NAV ══ -->
+<nav id="nav">
+  <a href="#" class="n-logo">
+    <img src="./images/snr strike.webp" alt="SNR Strike Logo">
+    <span class="n-logo-text">SNR <em>STRIKE</em></span>
+  </a>
+  <ul class="n-links">
+    <li><a href="#about">Concept</a></li>
+    <li><a href="#features">Strategy</a></li>
+    <li><a href="#global">Global</a></li>
+    <li><a href="#community">Community</a></li>
+    <li><a href="https://t.me/snrstrike" target="_blank" class="n-btn">Join Now ⚡</a></li>
+  </ul>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-topbar"></div>
+  <div class="hero-mesh"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-logo-3d">
+    <div class="orbit-ring or1"><div class="orbit-dot od1"></div></div>
+    <div class="orbit-ring or2"><div class="orbit-dot od2"></div></div>
+    <div class="orbit-ring or3"></div>
+    <div class="logo-img-wrap">
+      <img src="./images/snr strike.webp" alt="SNR Strike">
+    </div>
+  </div>
+  <div class="hero-badge">
+    <div class="hb-dot"></div>
+    <div class="hb-txt">Global Trading Community ⚡</div>
+  </div>
+  <h1 class="hero-h1">
+    <span class="h1-line1">SNR</span>
+    <span class="h1-line2">STRIKE</span>
+  </h1>
+  <div class="hero-tagline">
+    <div class="htd"></div>
+    MSNR • Liquidity Concept
+    <div class="htd"></div>
+  </div>
+  <div class="hero-btns">
+    <a href="https://t.me/snrstrike" target="_blank" class="btn-p">Join Telegram ⚡</a>
+    <a href="#about" class="btn-s">Explore Concept</a>
+  </div>
+  <!-- <div class="hero-scroll">
+    <div class="hs-l"></div>
+    <div class="hs-t">Scroll</div>
+  </div> -->
+</section>
+
+<!-- ══ TICKER ══ -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <div class="ticker-item"><span class="ti-label">XAU/USD</span><span class="ti-val ti-green">▲ 3,124.50</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">EUR/USD</span><span class="ti-val ti-red">▼ 1.0842</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">BTC/USD</span><span class="ti-val ti-green">▲ 84,220</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">GBP/USD</span><span class="ti-val ti-green">▲ 1.2948</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">NAS100</span><span class="ti-val ti-red">▼ 17,840</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">ETH/USD</span><span class="ti-val ti-green">▲ 1,890</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">US30</span><span class="ti-val ti-green">▲ 40,120</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">USD/JPY</span><span class="ti-val ti-red">▼ 149.82</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">XAU/USD</span><span class="ti-val ti-green">▲ 3,124.50</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">EUR/USD</span><span class="ti-val ti-red">▼ 1.0842</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">BTC/USD</span><span class="ti-val ti-green">▲ 84,220</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">GBP/USD</span><span class="ti-val ti-green">▲ 1.2948</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">NAS100</span><span class="ti-val ti-red">▼ 17,840</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">ETH/USD</span><span class="ti-val ti-green">▲ 1,890</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">US30</span><span class="ti-val ti-green">▲ 40,120</span></div>
+    <div class="ti-sep">·</div>
+    <div class="ticker-item"><span class="ti-label">USD/JPY</span><span class="ti-val ti-red">▼ 149.82</span></div>
+    <div class="ti-sep">·</div>
+  </div>
+</div>
+
+<!-- ══ ABOUT ══ -->
+<section id="about" class="sec">
+  <div class="about-grid">
+    <div>
+      <div class="sec-ey">The Concept</div>
+      <h2 class="sec-h2">Master the<br>Market Structure</h2>
+      <p class="sec-sub">SNR Strike equips traders worldwide with the deepest understanding of price action — the same mechanisms used by institutional money. No indicators. Pure structure.</p>
+      <div class="chips">
+        <div class="chip">
+          <div class="chip-icon" style="background:rgba(0,232,150,.08);border:1px solid rgba(0,232,150,.15)">📊</div>
+          <div class="chip-info">
+            <div class="chip-title">MSNR Framework</div>
+            <div class="chip-sub">Market Structure & SNR Zone mastery</div>
+          </div>
+        </div>
+        <div class="chip">
+          <div class="chip-icon" style="background:rgba(255,51,85,.08);border:1px solid rgba(255,51,85,.15)">🌊</div>
+          <div class="chip-info">
+            <div class="chip-title">Liquidity Concept</div>
+            <div class="chip-sub">Hunt liquidity like institutional traders</div>
+          </div>
+        </div>
+        <div class="chip">
+          <div class="chip-icon" style="background:rgba(255,209,102,.08);border:1px solid rgba(255,209,102,.15)">📐</div>
+          <div class="chip-info">
+            <div class="chip-title">Quarterly Theory (CRT)</div>
+            <div class="chip-sub">Candle Range Theory × quarterly targets</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="chart-3d-wrap">
+      <div class="chart-3d">
+        <div class="c3h">
+          <div class="c3p">XAU / USD</div>
+          <div class="c3b">Live</div>
+        </div>
+        <div class="c3body">
+          <div class="c3grid">
+            <div class="c3gl"></div><div class="c3gl"></div><div class="c3gl"></div><div class="c3gl"></div>
+          </div>
+          <div class="cv3"><div class="cw3" style="height:10px;background:var(--green)"></div><div class="cb3" style="height:38px;background:var(--green);box-shadow:0 0 10px rgba(0,232,150,.35)"></div><div class="cw3" style="height:7px;background:var(--green)"></div></div>
+          <div class="cv3"><div class="cw3" style="height:7px;background:var(--red)"></div><div class="cb3" style="height:52px;background:var(--red);box-shadow:0 0 10px rgba(255,51,85,.35)"></div><div class="cw3" style="height:12px;background:var(--red)"></div></div>
+          <div class="cv3"><div class="cw3" style="height:16px;background:var(--green)"></div><div class="cb3" style="height:76px;background:var(--green);box-shadow:0 0 14px rgba(0,232,150,.4)"></div><div class="cw3" style="height:9px;background:var(--green)"></div></div>
+          <div class="cv3"><div class="cw3" style="height:6px;background:var(--red)"></div><div class="cb3" style="height:44px;background:var(--red);box-shadow:0 0 10px rgba(255,51,85,.35)"></div><div class="cw3" style="height:16px;background:var(--red)"></div></div>
+          <div class="cv3"><div class="cw3" style="height:20px;background:var(--green)"></div><div class="cb3" style="height:110px;background:var(--green);box-shadow:0 0 18px rgba(0,232,150,.45)"></div><div class="cw3" style="height:11px;background:var(--green)"></div></div>
+          <div class="cv3"><div class="cw3" style="height:9px;background:var(--red)"></div><div class="cb3" style="height:62px;background:var(--red);box-shadow:0 0 12px rgba(255,51,85,.4)"></div><div class="cw3" style="height:18px;background:var(--red)"></div></div>
+          <div class="cv3"><div class="cw3" style="height:26px;background:var(--green)"></div><div class="cb3" style="height:130px;background:var(--green);box-shadow:0 0 22px rgba(0,232,150,.5)"></div><div class="cw3" style="height:14px;background:var(--green)"></div></div>
+        </div>
+        <div class="c3f">
+          <div class="c3price">+3.7%</div>
+          <div class="c3chg">↑ Bullish Structure</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURES ══ -->
+<section id="features" class="sec features-sec">
+  <div class="feat-head">
+    <div class="sec-ey">What We Teach</div>
+    <h2 class="sec-h2">Our Strategy</h2>
+  </div>
+  <div class="feat-grid">
+    <div class="f-card"><div class="f-top-line"></div><div class="f-num">01</div><span class="f-icon">📈</span><div class="f-title">Support & Resistance</div><div class="f-desc">Identify premium and discount price zones where institutional orders are placed. The foundation of every SNR Strike setup.</div></div>
+    <div class="f-card r"><div class="f-top-line"></div><div class="f-num">02</div><span class="f-icon">🌊</span><div class="f-title">Liquidity Hunting</div><div class="f-desc">Understand how smart money sweeps stops, creates false breakouts, and harvests liquidity before the real directional move.</div></div>
+    <div class="f-card"><div class="f-top-line"></div><div class="f-num">03</div><span class="f-icon">🏗️</span><div class="f-title">Market Structure</div><div class="f-desc">Read BOS, ChoCH, and displacement candles to pinpoint exact institutional intent across all timeframes.</div></div>
+    <div class="f-card r"><div class="f-top-line"></div><div class="f-num">04</div><span class="f-icon">📐</span><div class="f-title">Quarterly Theory</div><div class="f-desc">Apply CRT and quarterly price objectives to build a macro-to-micro trading framework with elite precision entries.</div></div>
+    <div class="f-card"><div class="f-top-line"></div><div class="f-num">05</div><span class="f-icon">⚡</span><div class="f-title">Live Signals</div><div class="f-desc">Real-time ideas on Gold, Forex, Crypto and Indices — filtered through MSNR before publishing to the community.</div></div>
+    <div class="f-card r"><div class="f-top-line"></div><div class="f-num">06</div><span class="f-icon">🌍</span><div class="f-title">Global Community</div><div class="f-desc">Traders from every continent collaborate, share setups, and grow together under one unified SNR Strike philosophy.</div></div>
+  </div>
+</section>
+
+<!-- ══ GLOBAL 3D WORLD MAP ══ -->
+<section id="global" class="globe-sec">
+  <div class="globe-head">
+    <div class="sec-ey">Worldwide Reach</div>
+    <h2 class="sec-h2">One Community.<br>Every Market.</h2>
+    <p class="sec-sub" style="margin:0 auto;text-align:center">From Asia to Europe, Americas to Africa — SNR Strike traders operate across every major financial market and timezone.</p>
+  </div>
+
+  <div class="worldmap-container">
+    <!-- Header bar with logo -->
+    <div class="map-header-bar">
+      <div class="map-header-left">
+        <img src="./images/snr strike.webp" alt="SNR Strike" class="map-header-logo">
+        <span class="map-header-title">SNR Strike · Global Network</span>
+      </div>
+      <div class="map-live-badge">
+        <div class="map-live-dot"></div>
+        <span class="map-live-text">Live</span>
+      </div>
+      <div class="map-stats-bar">
+        <div class="map-stat">
+          <span class="map-stat-val" id="memberCount">12,400+</span>
+          <span class="map-stat-lbl">Members</span>
+        </div>
+        <div class="map-stat">
+          <span class="map-stat-val">7</span>
+          <span class="map-stat-lbl">Regions</span>
+        </div>
+        <div class="map-stat">
+          <span class="map-stat-val">24/7</span>
+          <span class="map-stat-lbl">Active</span>
+        </div>
+      </div>
+    </div>
+    <canvas id="worldMap"></canvas>
+    <div class="map-tooltip" id="mapTooltip">
+      <div class="map-tooltip-name" id="tooltipName"></div>
+      <div class="map-tooltip-info" id="tooltipInfo"></div>
+    </div>
+  </div>
+
+  <div class="region-grid">
+    <div class="region-chip"><div class="rc-dot"></div>Asia Pacific</div>
+    <div class="region-chip"><div class="rc-dot"></div>South Asia</div>
+    <div class="region-chip"><div class="rc-dot"></div>Middle East</div>
+    <div class="region-chip"><div class="rc-dot"></div>Europe</div>
+    <div class="region-chip"><div class="rc-dot"></div>Africa</div>
+    <div class="region-chip"><div class="rc-dot"></div>Americas</div>
+    <div class="region-chip"><div class="rc-dot"></div>Southeast Asia</div>
+  </div>
+</section>
+
+<!-- ══ SOCIAL ══ -->
+<section id="community" class="social-sec">
+  <div class="social-head">
+    <div class="sec-ey">Find Us</div>
+    <h2 class="sec-h2">Join the Strike</h2>
+    <p class="sec-sub">Follow SNR Strike across all platforms — daily analysis, live setups, education and community.</p>
+  </div>
+  <div class="s-grid">
+    <a href="https://t.me/snrstrike" target="_blank" class="s-card sc-tg">
+      <div class="s-top-line"></div>
+      <div class="si">
+        <svg width="44" height="44" viewBox="0 0 48 48" fill="none">
+          <path d="M24 4C12.95 4 4 12.95 4 24C4 35.05 12.95 44 24 44C35.05 44 44 35.05 44 24C44 12.95 35.05 4 24 4ZM33.4 16.2L30.1 32C29.9 32.9 29.3 33.1 28.6 32.7L23.6 29L21.2 31.3C20.9 31.6 20.7 31.8 20.2 31.8L20.5 26.7L29.6 18.4C30 18.1 29.5 17.9 28.9 18.2L17.6 25.4L12.7 23.9C11.6 23.6 11.6 22.8 12.9 22.3L32 15C32.9 14.7 33.7 15.2 33.4 16.2Z" fill="#25b7f1"/>
+        </svg>
+      </div>
+      <div class="s-name">Telegram</div>
+      <div class="s-handle">@snrstrike</div>
+      <div class="s-arrow">↗</div>
+    </a>
+    <a href="https://www.instagram.com/snrstrike" target="_blank" class="s-card sc-ig">
+      <div class="s-top-line"></div>
+      <div class="si">
+        <svg width="44" height="44" viewBox="0 0 48 48" fill="none">
+          <defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#f09433"/><stop offset="25%" stop-color="#e6683c"/><stop offset="50%" stop-color="#dc2743"/><stop offset="75%" stop-color="#cc2366"/><stop offset="100%" stop-color="#bc1888"/></linearGradient></defs>
+          <rect x="4" y="4" width="40" height="40" rx="12" stroke="url(#ig)" stroke-width="3" fill="none"/>
+          <circle cx="24" cy="24" r="9" stroke="url(#ig)" stroke-width="3" fill="none"/>
+          <circle cx="34" cy="14" r="2.5" fill="url(#ig)"/>
+        </svg>
+      </div>
+      <div class="s-name">Instagram</div>
+      <div class="s-handle">@snrstrike</div>
+      <div class="s-arrow">↗</div>
+    </a>
+    <a href="https://x.com/SnrStrike" target="_blank" class="s-card sc-tw">
+      <div class="s-top-line"></div>
+      <div class="si">
+        <svg width="44" height="44" viewBox="0 0 48 48" fill="white">
+          <path d="M36.2 6H42L29.4 20.5L44 42H32.5L23.6 30.2L13.4 42H7.6L21 26.5L7 6H18.8L26.8 16.8L36.2 6ZM34.1 38.5H37.1L17 9.1H13.8L34.1 38.5Z"/>
+        </svg>
+      </div>
+      <div class="s-name">X (Twitter)</div>
+      <div class="s-handle">@SnrStrike</div>
+      <div class="s-arrow">↗</div>
+    </a>
+    <a href="https://www.tiktok.com/@snr_strike" target="_blank" class="s-card sc-tt">
+      <div class="s-top-line"></div>
+      <div class="si">
+        <svg width="44" height="44" viewBox="0 0 48 48" fill="none">
+          <path d="M32 4H26V30C26 33.3 23.3 36 20 36C16.7 36 14 33.3 14 30C14 26.7 16.7 24 20 24V18C13.4 18 8 23.4 8 30C8 36.6 13.4 42 20 42C26.6 42 32 36.6 32 30V17.2C34.5 18.9 37.6 20 41 20V14C36.2 14 32 9.4 32 4Z" fill="#ff0050"/>
+        </svg>
+      </div>
+      <div class="s-name">TikTok</div>
+      <div class="s-handle">@snr_strike</div>
+      <div class="s-arrow">↗</div>
+    </a>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<div class="cta-sec">
+  <div class="cta-in">
+    <div class="cta-ml"></div>
+    <div class="cta-mr"></div>
+    <div class="cta-logo">
+      <img src="./images/snr strike.webp" alt="SNR Strike">
+    </div>
+    <h2 class="cta-h2">Ready to Strike<br>the Market?</h2>
+    <p class="cta-sub">Join thousands of traders globally learning the MSNR & Liquidity Concept. Backtested \ Powerful \ Real.</p>
+    <div class="cta-btns">
+      <a href="https://t.me/snrstrike" target="_blank" class="btn-p">Join Telegram ⚡</a>
+      <a href="https://www.instagram.com/snrstrike" target="_blank" class="btn-s">Follow Instagram</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <a href="#" class="f-logo">
+    <img src="./images/snr strike.webp" alt="SNR Strike">
+    <span class="f-logo-txt">SNR <em>STRIKE</em></span>
+  </a>
+  <ul class="f-links">
+    <li><a href="https://t.me/snrstrike" target="_blank">Telegram</a></li>
+    <li><a href="https://www.instagram.com/snrstrike" target="_blank">Instagram</a></li>
+    <li><a href="https://x.com/SnrStrike" target="_blank">Twitter</a></li>
+    <li><a href="https://www.tiktok.com/@snr_strike" target="_blank">TikTok</a></li>
+  </ul>
+  <div class="f-right">⚡ SNR Strike · MSNR Liquidity Concept · Global Community</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
